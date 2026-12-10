@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FF5500">
+  <meta name="description" content="Menos comissão, mais reservas diretas. Conheça a Tangie Hospitality e faça o Raio-X da Temporada da sua pousada ou gestora em Florianópolis.">
+  <meta property="og:title" content="Tangie Hospitality — sua temporada, com mais margem">
+  <meta property="og:description" content="Descubra o peso das comissões e das mensagens sem resposta. IA aplicada à hospitalidade, com a presença local da Tangie Labs.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <title>Tangie Hospitality — sua temporada, com mais margem</title>
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="preload" as="image" href="/assets/coast.webp">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" aria-label="Tangie Labs, início"><img src="/assets/tangie-logo.webp" alt="Tangie Labs" width="168" height="72"><span>HOSPITALITY</span></a>
+    <nav aria-label="Navegação principal"><a href="#solucoes">A solução</a><a href="#raio-x">Raio-X da Temporada</a><a href="#planos">Planos</a></nav>
+    <a class="button button-small" href="#diagnostico">Vamos conversar <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="conteudo">
+  <section class="hero container" id="inicio">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="green-dot"></span> De Floripa. Para quem hospeda.</p>
+      <h1>A temporada<br>é curta.<br><span>Sua margem<br>não precisa ser.</span></h1>
+      <p class="hero-description">Você cuida de quem chega. A gente ajuda a cuidar das reservas que escapam, das mensagens que acumulam e dos números que ninguém vê.</p>
+      <div class="hero-actions"><a class="button" href="#raio-x">Descobrir o que estou perdendo <span aria-hidden="true">↗</span></a><span>Raio-X gratuito.<br>Sem cadastro, sem enrolação.</span></div>
+      <div class="hero-footnote"><span aria-hidden="true">↳</span> IA aplicada a pousadas e gestoras de temporada.</div>
+    </div>
+    <div class="hero-visual">
+      <div class="photo-frame"><img class="hero-photo" src="/assets/coast.webp" alt="Praia tropical de águas azuis, areia clara e coqueiros" width="1100" height="1400" fetchpriority="high"><div class="photo-top"><span>O VERÃO NÃO ESPERA.</span><span aria-hidden="true">☀</span></div><p class="photo-caption">Mais hospitalidade.<br>Menos gargalo.</p></div>
+      <div class="hero-note"><span class="note-icon" aria-hidden="true">↗</span><div><strong>O invisível, em reais.</strong><span>Mais clareza para a próxima reserva.</span></div><span class="note-spark" aria-hidden="true">✳</span></div>
+      <span class="photo-credit">Imagem ilustrativa · Foto: Sean Oulashin / Unsplash</span>
+    </div>
+  </section>
+
+  <div class="strip"><div class="container strip-inner"><span>Menos comissão</span><b aria-hidden="true">✳</b><span>Mais reservas diretas</span><b aria-hidden="true">✳</b><span>Atendimento sem fila</span><b aria-hidden="true">✳</b><span>Gestão de verdade</span></div></div>
+
+  <section class="pain-section section-pad" id="gargalos">
+    <div class="container"><div class="section-heading split"><div><p class="eyebrow light">Parece familiar?</p><h2>Casa cheia.<br>Caixa nem tanto.</h2></div><p>Na alta, falta braço. Na baixa, falta reserva.<br>O problema não é falta de trabalho.<br>É o que se perde no meio dele.</p></div>
+      <div class="pain-grid"><article><span class="card-number">01 / RESERVAS</span><div class="line-icon" aria-hidden="true">↗</div><h3>Você hospeda.<br>A OTA leva a fatia.</h3><p>A reserva chega, mas parte da receita fica no caminho. Quanto da sua margem vai para as plataformas?</p></article><article><span class="card-number">02 / ATENDIMENTO</span><div class="line-icon" aria-hidden="true">↔</div><h3>“Tem vaga?”<br>O silêncio custa caro.</h3><p>WhatsApp, Instagram, três idiomas. Enquanto a equipe faz o check-in, a próxima reserva pode ir embora.</p></article><article><span class="card-number">03 / OPERAÇÃO</span><div class="line-icon" aria-hidden="true">⌁</div><h3>A temporada voa.<br>A planilha fica.</h3><p>Equipe temporária, avaliações e números espalhados. O urgente ocupa o lugar do que faz o negócio crescer.</p></article></div>
+    </div>
+  </section>
+
+  <section class="calculator-section section-pad" id="raio-x">
+    <div class="container"><div class="section-heading"><p class="eyebrow">Menos achismo. Mais conta.</p><div class="split"><h2>Raio-X da<br><span>Temporada.</span></h2><p>Coloque seus números na mesa.<br>Descubra quanto fica em comissões e o potencial das mensagens sem resposta.</p></div></div>
+      <div class="calculator-layout">
+        <form class="calculator-inputs" id="calculator-form">
+          <div class="form-section-title"><span class="step-circle">1</span><h3>A sua operação</h3><span class="small-note">No período escolhido</span></div>
+          <div class="field-grid">
+            <label>Quartos ou imóveis<input name="rooms" id="rooms" type="number" min="1" max="1000" step="1" value="20" required inputmode="numeric"></label>
+            <label>Diária média (R$)<input name="dailyRate" id="dailyRate" type="number" min="1" max="100000" step="0.01" value="500" required inputmode="decimal"></label>
+            <label>Ocupação média (%)<input name="occupancy" id="occupancy" type="number" min="0" max="100" step="0.1" value="70" required inputmode="decimal"></label>
+            <label>Duração da temporada (dias)<input name="days" id="days" type="number" min="1" max="366" step="1" value="90" required inputmode="numeric"></label>
+            <label>Reservas por OTAs (%)<input name="otaShare" id="otaShare" type="number" min="0" max="100" step="0.1" value="60" required inputmode="decimal"><span class="field-help">Booking, Airbnb e outras plataformas</span></label>
+            <label>Comissão média da OTA (%)<input name="commission" id="commission" type="number" min="0" max="100" step="0.1" value="15" required inputmode="decimal"><span class="field-help">Use a taxa real do seu contrato</span></label>
+          </div>
+          <div class="form-section-title second"><span class="step-circle">2</span><h3>O que ficou sem resposta</h3></div>
+          <div class="field-grid"><label class="full-field">Consultas sem resposta no período<input name="unanswered" id="unanswered" type="number" min="0" max="100000" step="1" value="120" required inputmode="numeric"><span class="field-help">Conte contatos únicos, não cada mensagem da conversa.</span></label><label>Conversão estimada (%)<input name="conversion" id="conversion" type="number" min="0" max="100" step="0.1" value="10" required inputmode="decimal"></label><label>Noites por reserva<input name="nights" id="nights" type="number" min="1" max="366" step="1" value="3" required inputmode="numeric"></label></div>
+          <button class="button full-button" type="submit">Calcular meu Raio-X <span aria-hidden="true">↗</span></button><p class="calculator-error" id="calculator-error" role="alert"></p>
+          <noscript><p>Ative o JavaScript para usar a calculadora. O formulário de diagnóstico abaixo funciona sem JavaScript.</p></noscript>
+        </form>
+        <div class="calculator-results" aria-live="polite" aria-atomic="true" id="calculator-results">
+          <div class="results-top"><span>SEU CENÁRIO ESTIMADO</span><span id="result-period">90 dias</span></div>
+          <p class="result-label">A fatia que fica com as OTAs</p><strong class="result-amount" id="commission-result">R$ 56.700</strong><p class="result-description">em comissões sobre <span id="ota-revenue">R$ 378.000</span> de receita via plataformas.</p>
+          <div class="potential-result"><span class="result-label">Receita potencial não captada</span><strong id="potential-result">R$ 18.000</strong><p>Se <span id="conversion-result">10%</span> dos contatos sem resposta virassem reservas. Não é lucro nem receita garantida.</p><p class="capacity-note" id="capacity-note" hidden>Estimativa limitada às diárias ainda disponíveis no período.</p></div>
+          <div class="savings-result"><span aria-hidden="true">↳</span><p>Migrar <strong>10% da receita das OTAs</strong> para reserva direta economizaria <strong id="savings-result">R$ 5.670</strong> em comissão, antes de custos de venda direta.</p></div>
+          <a class="button button-white full-button" href="#diagnostico">Quero entender meus números <span aria-hidden="true">↗</span></a>
+          <p class="result-disclaimer">Simulação, não promessa. Comissões são custo; consultas são oportunidade de receita. Não somamos os dois. Valores arredondados.</p>
+        </div>
+      </div>
+      <details class="methodology"><summary>De onde saem esses números? <span aria-hidden="true">+</span></summary><div><p><strong>Comissões:</strong> quartos × dias × ocupação × diária média × participação das OTAs × comissão.</p><p><strong>Receita potencial:</strong> contatos sem resposta × conversão estimada × noites × diária média, limitada à capacidade não ocupada. Reservas devem caber nas datas disponíveis; a conta não prevê disponibilidade por data, cancelamentos ou custos operacionais.</p><p>São hipóteses editáveis, não médias de mercado. A simulação considera a mesma diária e duração média por canal, consultas diretas únicas e sem sobreposição com as reservas já realizadas. Economia em venda direta não considera mídia, motor de reservas ou taxas de pagamento. Nenhum dado da calculadora é enviado sem o formulário de diagnóstico.</p></div></details>
+    </div>
+  </section>
+
+  <section class="solutions-section section-pad" id="solucoes"><div class="container"><div class="section-heading split"><div><p class="eyebrow">Tecnologia nos bastidores. Você na hospitalidade.</p><h2>Não é mais um sistema.<br>É menos um gargalo.</h2></div><p>A proposta da Tangie é implementar com você — sem trocar o que já funciona. Começamos pelo que mais pesa no seu negócio.</p></div>
+    <div class="solutions-grid"><article><span class="solution-index">/ 01</span><h3>Atender sem<br>deixar escapar.</h3><p>Concierge de reservas em português, espanhol e inglês, com suas informações e passagem para a equipe humana.</p><span class="solution-status">Primeiro módulo em validação</span></article><article><span class="solution-index">/ 02</span><h3>Trazer a reserva<br>para a sua casa.</h3><p>Follow-up de orçamentos, relacionamento com hóspedes e reputação para depender menos das plataformas.</p><span class="solution-status">Próximos módulos</span></article><article><span class="solution-index">/ 03</span><h3>Enxergar o que<br>fica no caixa.</h3><p>Margem por canal, rotina da equipe e ações de baixa temporada. Decisões com números, não só com intuição.</p><span class="solution-status">Evolução do portfólio</span></article></div>
+    <div class="local-note"><span class="location-pin" aria-hidden="true">◎</span><p><strong>Feito perto de quem hospeda.</strong> Tangie Labs, no Norte da Ilha, em Florianópolis. Diagnóstico online ou presencial, conforme disponibilidade.</p><a href="#diagnostico">Conheça a proposta <span aria-hidden="true">↗</span></a></div>
+  </div></section>
+
+  <section class="pricing-section section-pad" id="planos"><div class="container"><div class="section-heading"><p class="eyebrow">Um passo de cada vez.</p><div class="split"><h2>O tamanho certo<br>para a sua temporada.</h2><p>Primeiro, entender. Depois, implementar.<br>Preços de referência para validação — proposta final após o diagnóstico, sem contratação online.</p></div></div>
+    <div class="pricing-grid"><article class="price-card"><span class="plan-label">O PRIMEIRO GARGALO, RESOLVIDO</span><h3>Essencial</h3><div class="price"><strong>R$ 490–790</strong><span>/mês</span></div><p class="setup">+ implementação de R$ 1.500</p><p class="plan-intro">Para organizar o atendimento e não deixar a próxima conversa esfriar.</p><ul><li>Atendimento e reservas com IA</li><li>WhatsApp e Instagram, PT/ES/EN</li><li>Encaminhamento para sua equipe</li><li>Painel simples de acompanhamento</li></ul><a class="button button-outline full-button plan-cta" href="#diagnostico" data-plan="Essencial">Conversar sobre o Essencial <span aria-hidden="true">↗</span></a></article>
+    <article class="price-card featured"><span class="plan-label">A PROPOSTA PARA A ALTA TEMPORADA</span><h3>Temporada <span aria-hidden="true">✳</span></h3><div class="price"><strong>R$ 1.290–1.990</strong><span>/mês</span></div><p class="setup">+ implementação de R$ 3.000</p><p class="plan-intro">Para conectar atendimento, reservas diretas e a rotina da operação.</p><ul><li>Tudo do Essencial</li><li>Recuperação de reservas diretas</li><li>Reputação e avaliações</li><li>Treinamento de temporários</li><li>Relatório mensal de gestão</li></ul><a class="button full-button plan-cta" href="#diagnostico" data-plan="Temporada">Conversar sobre o Temporada <span aria-hidden="true">↗</span></a></article>
+    <article class="price-card"><span class="plan-label">A TEMPORADA INTEIRA NO RADAR</span><h3>Gestão Inteligente</h3><div class="price"><strong>R$ 2.990–4.490</strong><span>/mês</span></div><p class="setup">Implementação sob consulta</p><p class="plan-intro">Para acompanhar a margem na alta e preparar as oportunidades da baixa.</p><ul><li>Tudo do Temporada</li><li>Caixa e margem por canal</li><li>Precificação assistida</li><li>Campanhas de baixa temporada</li><li>Mentoria mensal de gestão</li></ul><a class="button button-outline full-button plan-cta" href="#diagnostico" data-plan="Gestão Inteligente">Conversar sobre Gestão <span aria-hidden="true">↗</span></a></article></div>
+    <p class="pricing-note">Portfólio em construção. Escopo, disponibilidade, integrações e custos de uso de APIs, mensagens ou mídia serão definidos na proposta. Nenhum agente é ativado por este site.</p>
+  </div></section>
+
+  <section class="diagnosis-section section-pad" id="diagnostico"><div class="container diagnosis-layout"><div class="diagnosis-copy"><p class="eyebrow">O próximo passo é uma boa conversa.</p><h2>O que está<br>invisível na<br><span>sua pousada?</span></h2><p>O Diagnóstico Tangie é o ponto de partida para descobrir onde a operação perde margem e o que vale resolver primeiro.</p><ol class="diagnosis-steps"><li><span>01</span><div><strong>Olhamos para a operação.</strong><p>Uma sessão de até 2 horas, online ou presencial.</p></div></li><li><span>02</span><div><strong>Traduzimos gargalos em prioridades.</strong><p>Relatório com oportunidades e um plano de ação.</p></div></li><li><span>03</span><div><strong>Você decide o próximo passo.</strong><p>Sem compromisso com os planos mensais.</p></div></li></ol><div class="diagnosis-price"><strong>R$ 490</strong><p>Preço de referência do diagnóstico.<br>Abatido na contratação de um plano, conforme proposta.</p></div></div>
+    <form class="lead-form" id="lead-form" name="diagnostico" method="POST" data-netlify="true" netlify-honeypot="company-website" action="/obrigado.html">
+      <input type="hidden" name="form-name" value="diagnostico"><input type="hidden" name="simulation" id="simulation-input"><input type="hidden" name="selected-plan" id="selected-plan" value="A definir"><input type="hidden" name="privacy-version" value="2026-12-10">
+      <p class="honeypot" aria-hidden="true"><label>Não preencha este campo: <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+      <h3>Vamos olhar para o seu negócio?</h3><p>Deixe seu contato para alinharmos escopo, valor e agenda. O envio não gera cobrança.</p>
+      <label>Seu nome<input name="name" autocomplete="name" required maxlength="100" placeholder="Como podemos chamar você?"></label>
+      <label>Nome da pousada ou gestora<input name="business" autocomplete="organization" required maxlength="150" placeholder="O nome da sua operação"></label>
+      <div class="field-grid"><label>E-mail<input name="email" type="email" autocomplete="email" required maxlength="150" placeholder="voce@empresa.com.br"></label><label>WhatsApp com DDD<input name="phone" type="tel" autocomplete="tel" required minlength="10" maxlength="22" pattern="[+0-9\(\) .\-]{10,22}" placeholder="(48) 99999-9999"></label></div>
+      <div class="field-grid"><label>Tipo de operação<select name="segment" required><option value="">Selecione</option><option>Pousada / hotel independente</option><option>Gestora de temporada</option><option>Anfitrião profissional</option><option>Outro</option></select></label><label>Cidade<input name="city" autocomplete="address-level2" required maxlength="100" placeholder="Ex.: Florianópolis"></label></div>
+      <label>Qual gargalo mais pesa hoje? <span class="optional">(opcional)</span><textarea name="challenge" rows="3" maxlength="1000" placeholder="Mensagens, comissões, equipe, caixa…"></textarea></label>
+      <label class="consent"><input type="checkbox" name="consent" value="Aceito contato sobre o diagnóstico e a política de privacidade" required><span>Concordo com o uso dos meus dados e da simulação para contato sobre o diagnóstico, conforme a <a href="/privacidade.html" target="_blank" rel="noopener">Política de Privacidade (abre em nova aba)</a>.</span></label>
+      <button class="button full-button" type="submit" id="lead-submit">Quero conversar sobre o diagnóstico <span aria-hidden="true">↗</span></button>
+      <p class="form-status" id="lead-status" role="status" tabindex="-1"></p><p class="form-footnote">Sem spam. Sem cobrança. Só uma conversa com contexto.</p>
+    </form>
+  </div></section>
+
+  <section class="faq-section section-pad"><div class="container faq-layout"><div><p class="eyebrow">Sem conversa atravessada.</p><h2>Antes da<br>próxima reserva.</h2></div><div class="faq-list"><details><summary>Já posso contratar os agentes? <span aria-hidden="true">+</span></summary><p>Estamos na fase de diagnóstico e validação com pousadas e gestoras. Os planos mostram a direção do portfólio, não um software pronto para ativação imediata. Escopo, prazos e disponibilidade são combinados na proposta.</p></details><details><summary>Preciso trocar meu sistema de reservas? <span aria-hidden="true">+</span></summary><p>A proposta é preservar o que funciona. No diagnóstico avaliamos seu PMS, canais e processos. Qualquer integração depende da disponibilidade técnica e de autorização; nenhuma é presumida ou garantida.</p></details><details><summary>A IA substitui a minha equipe? <span aria-hidden="true">+</span></summary><p>Não é essa a proposta. A ideia é tirar tarefas repetitivas da frente e encaminhar exceções para uma pessoa, mantendo a equipe no controle da experiência do hóspede.</p></details><details><summary>O resultado do Raio-X é uma economia garantida? <span aria-hidden="true">+</span></summary><p>Não. É uma simulação com os dados e hipóteses que você informa. Custos e receita potencial são apresentados separadamente. O diagnóstico valida as oportunidades na sua realidade, sem promessa de retorno.</p></details><details><summary>Atendem só Florianópolis? <span aria-hidden="true">+</span></summary><p>Começamos perto de casa, com foco no Norte da Ilha e em Florianópolis. Também podemos conversar online com operações de outras cidades; a disponibilidade é avaliada caso a caso.</p></details></div></div></section>
+</main>
+<footer><div class="container footer-top"><a class="brand" href="#inicio" aria-label="Voltar ao início"><img src="/assets/tangie-logo.webp" alt="Tangie Labs" width="168" height="72"></a><p>Tangibilizar o invisível.<br><span>Na hospitalidade, começa pela sua margem.</span></p><a href="mailto:contato@tangielabs.com.br">contato@tangielabs.com.br <span aria-hidden="true">↗</span></a></div><div class="container footer-bottom"><span>© 2026 Tangie Labs · Florianópolis, SC</span><span>Hospitality é uma vertical em validação.</span><a href="/privacidade.html">Privacidade</a></div></footer>
+</body>
+</html>
