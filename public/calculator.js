@@ -8,7 +8,7 @@ export function calculate(values) {
     const raw = values[key];
     const n = Number(raw);
     if (raw === '' || raw == null || !Number.isFinite(n) || n < min || n > max) throw new RangeError(`Valor inválido: ${key}`);
-    if (['rooms', 'days', 'unanswered', 'nights'].includes(key) && !Number.isInteger(n)) throw new RangeError(`Use um número inteiro: ${key}`);
+    if (['rooms', 'days', 'unanswered'].includes(key) && !Number.isInteger(n)) throw new RangeError(`Use um número inteiro: ${key}`);
     v[key] = n;
   }
   const occupiedNights = v.rooms * v.days * v.occupancy / 100;

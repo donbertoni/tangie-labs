@@ -40,3 +40,11 @@ test('cenário anual e entradas decimais preservam a aritmética', () => {
   assert.equal(r.commissions, 136875);
   assert.ok(Math.abs(calculate({ ...defaults, commission: '15.5' }).commissions - 58590) < .001);
 });
+
+test('duração média aceita frações sem arredondar a oportunidade', () => {
+  const r = calculate({ ...defaults, nights: '2.5' });
+  assert.equal(r.values.nights, 2.5);
+  assert.equal(r.potentialRevenue, 15000);
+  assert.equal(r.capacityLimited, false);
+  assert.equal(calculate({ ...defaults, nights: 2.5, occupancy: 100 }).potentialRevenue, 0);
+});
