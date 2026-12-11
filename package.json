@@ -1,0 +1,13 @@
+{
+  "name": "tangie-hospitality",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node --check public/app.js && node --check public/calculator.js"
+  },
+  "engines": { "node": ">=22" }
+}
