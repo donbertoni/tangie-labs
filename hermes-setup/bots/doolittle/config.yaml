@@ -1,0 +1,38 @@
+model:
+  provider: openrouter
+  default: nvidia/nemotron-3.5-lightning:free
+  extra_body:
+    provider:
+      allow_fallbacks: false
+fallback_providers: []
+openrouter:
+  response_cache: false
+terminal:
+  backend: local
+memory:
+  memory_char_limit: 2200
+  user_char_limit: 1375
+  write_approval: true
+auxiliary:
+  free_only: true
+  openrouter_model: google/gemma-4-26b-a4b-it:free
+  compression: &auxiliar
+    provider: openrouter
+    model: google/gemma-4-26b-a4b-it:free
+    reasoning_effort: low
+    extra_body:
+      provider:
+        allow_fallbacks: false
+  mcp: *auxiliar
+  title_generation:
+    model_upgrade_enabled: false
+agent:
+  reasoning_effort: high
+delegation:
+  max_spawn_depth: 1
+  max_iterations: 12
+  max_concurrent_children: 1
+  auto_resume: false
+  inherit_mcp_toolsets: false
+  fallback_providers: []
+  orchestrator_enabled: false
