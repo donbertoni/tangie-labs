@@ -16,7 +16,8 @@ function renderCalculation() {
     document.querySelector('#result-period').textContent = `${lastSimulation.period} dias`;
     document.querySelector('#conversion-result').textContent = `${lastSimulation.values.conversion}%`;
     document.querySelector('#capacity-note').hidden = !lastSimulation.capacityLimited;
-    document.querySelector('#simulation-input').value = JSON.stringify(lastSimulation);
+    // Display the example immediately, but only attach figures the visitor has edited.
+    if (calculatorDirty) document.querySelector('#simulation-input').value = JSON.stringify(lastSimulation);
     document.querySelector('#calculator-error').textContent = '';
     calculatorDirty = false;
     return true;
