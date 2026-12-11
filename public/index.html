@@ -52,6 +52,7 @@
     <div class="container"><div class="section-heading"><p class="eyebrow">Menos achismo. Mais conta.</p><div class="split"><h2>Raio-X da<br><span>Temporada.</span></h2><p>Coloque seus números na mesa.<br>Descubra quanto fica em comissões e o potencial das mensagens sem resposta.</p></div></div>
       <div class="calculator-layout">
         <form class="calculator-inputs" id="calculator-form">
+          <fieldset id="calculator-fields" disabled>
           <div class="form-section-title"><span class="step-circle">1</span><h3>A sua operação</h3><span class="small-note">No período escolhido</span></div>
           <div class="field-grid">
             <label>Quartos ou imóveis<input name="rooms" id="rooms" type="number" min="1" max="1000" step="1" value="20" required inputmode="numeric"></label>
@@ -64,6 +65,7 @@
           <div class="form-section-title second"><span class="step-circle">2</span><h3>O que ficou sem resposta</h3></div>
           <div class="field-grid"><label class="full-field">Consultas sem resposta no período<input name="unanswered" id="unanswered" type="number" min="0" max="100000" step="1" value="120" required inputmode="numeric"><span class="field-help">Conte contatos únicos, não cada mensagem da conversa.</span></label><label>Conversão estimada (%)<input name="conversion" id="conversion" type="number" min="0" max="100" step="0.1" value="10" required inputmode="decimal"></label><label>Noites por reserva<input name="nights" id="nights" type="number" min="1" max="366" step="1" value="3" required inputmode="numeric"></label></div>
           <button class="button full-button" type="submit">Calcular meu Raio-X <span aria-hidden="true">↗</span></button><p class="calculator-error" id="calculator-error" role="alert"></p>
+          </fieldset>
           <noscript><p>Ative o JavaScript para usar a calculadora. O formulário de diagnóstico abaixo funciona sem JavaScript.</p></noscript>
         </form>
         <div class="calculator-results" aria-live="polite" aria-atomic="true" id="calculator-results">

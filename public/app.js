@@ -27,7 +27,6 @@ function renderCalculation() {
 }
 
 if (calculator) {
-  renderCalculation();
   calculator.addEventListener('input', () => { calculatorDirty = true; });
   calculator.addEventListener('submit', event => {
     event.preventDefault();
@@ -35,6 +34,9 @@ if (calculator) {
       document.querySelector('#calculator-results').scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
     }
   });
+  // Keep all fields disabled until JS owns submission: no financial inputs in URLs without JS.
+  document.querySelector('#calculator-fields').disabled = false;
+  renderCalculation();
 }
 
 document.querySelectorAll('.plan-cta').forEach(link => link.addEventListener('click', () => {
