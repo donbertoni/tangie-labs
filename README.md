@@ -1,5 +1,7 @@
 # Tangie Labs · Hospitality
 
+Tangie Labs — soluções de IA para turismo e hotelaria. Landing page Tangie Hospitality.
+
 Primeira landing page da vertical de turismo e hotelaria da Tangie Labs, voltada a pousadas independentes e gestoras de temporada em Florianópolis. Fase F0: comunicação, Raio-X e pedidos de diagnóstico; não é um produto de agentes já implementado.
 
 ## Desenvolvimento
